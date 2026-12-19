@@ -1,6 +1,6 @@
 cask "railoxide" do
-  version "0.3.0-rc.3"
-  sha256 "62a0d7307d0dfc1dc1dcd5059d78fe9c5462b446106e9fabd82813628039041c"
+  version "0.3.0-rc.4"
+  sha256 "64d1f82f6edc047cbe88edc822695dbc10462489a7fcf39864b83898a213286a"
 
   url "https://github.com/triamazikamno/railoxide/releases/download/v#{version}/RailOxide-v#{version}-macos-arm64.dmg"
   name "RailOxide"
